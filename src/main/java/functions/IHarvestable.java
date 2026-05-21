@@ -1,5 +1,6 @@
 package main.java.functions;
 
+// 适用对象：动物（产奶/蛋）、农作物（产果实）。
 public interface IHarvestable {
     // 判断当前状态是否可以收获
     boolean isHarvestable();
