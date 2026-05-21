@@ -13,5 +13,5 @@ public abstract class FarmAsset {
         return String.format("%s: $%.2f", name, baseCost);
     }
 
-    public abstract double getCurrentValue();
+    public abstract double getCurrentValue(); // 返回资产当前价值 (不同资产计算公式不同)
 }
