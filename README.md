@@ -18,3 +18,5 @@
 ### 3.实现奶牛 `DairyCow` 类
 这是本题的源代码：[DairyCow.java](src\main\java\assets\DairyCow.java)
 
+### 4.实现智能收割机 `SmartReaper` 类
+这是本题的源代码：[SmartReaper.java](src\main\java\assets\SmartReaper.java)
