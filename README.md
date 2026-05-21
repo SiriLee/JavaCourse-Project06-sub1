@@ -15,3 +15,6 @@
 ### 2.实现苹果树 `AppleTree` 类
 这是本题的源代码：[AppleTree.java](src\main\java\assets\AppleTree.java)
 
+### 3.实现奶牛 `DairyCow` 类
+这是本题的源代码：[DairyCow.java](src\main\java\assets\DairyCow.java)
+
