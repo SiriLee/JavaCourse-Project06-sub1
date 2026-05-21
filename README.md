@@ -20,3 +20,9 @@
 
 ### 4.实现智能收割机 `SmartReaper` 类
 这是本题的源代码：[SmartReaper.java](src\main\java\assets\SmartReaper.java)
+
+## Task3
+Vibe-coding记录：[chat.json]()
+
+这是本题的源代码：[FarmManager.java](src\main\java\system\FarmManager.java)
+

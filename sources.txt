@@ -1,0 +1,8 @@
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\assets\AppleTree.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\assets\DairyCow.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\assets\FarmAsset.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\assets\SmartReaper.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\assets\WoodenFence.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\functions\IHarvestable.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\functions\IMaintainable.java
+D:\Work\Projects\Java项目\HomeWork\Project06\sub-project1\src\main\java\system\FarmManager.java
