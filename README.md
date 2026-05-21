@@ -8,3 +8,7 @@
 - [IMaintainable.java](src\main\java\functions\IMaintainable.java)
 - [IHarvestable.java](src\main\java\functions\IHarvestable.java)
 
+## Task2
+### 1.实现木围栏 `WoodenFence` 类
+这是本题的源代码：[WoodenFence.java](src\main\java\assets\WoodenFence.java)
+
