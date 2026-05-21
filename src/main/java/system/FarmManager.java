@@ -3,12 +3,16 @@ package main.java.system;
 import java.util.ArrayList;
 import java.util.List;
 import main.java.assets.FarmAsset;
+import main.java.functions.IHarvestable;
+import main.java.functions.IMaintainable;
 
 public class FarmManager {
     private final List<FarmAsset> assets;
+    private double totalMaintenanceCost;
 
     public FarmManager() {
         this.assets = new ArrayList<>();
+        this.totalMaintenanceCost = 0.0;
     }
 
     public void addAsset(FarmAsset asset) {
@@ -27,6 +31,33 @@ public class FarmManager {
 
             System.out.printf("名称: %s, 基础成本: %.1f, 当前估值: %.1f%n", name, baseCost, currentValue);
         }
+    }
+
+    public void dailyProcess() {
+        totalMaintenanceCost = 0.0;
+
+        for (FarmAsset asset : assets) {
+            String name = extractName(asset.getAssetInfo());
+
+            if (asset instanceof IMaintainable) {
+                IMaintainable maintainable = (IMaintainable) asset;
+                double maintenanceCost = maintainable.performMaintenance();
+                totalMaintenanceCost += maintenanceCost;
+                System.out.printf("对 %s 进行维护，花费 %.1f 元。%n", name, maintenanceCost);
+            }
+
+            if (asset instanceof IHarvestable) {
+                IHarvestable harvestable = (IHarvestable) asset;
+                if (harvestable.isHarvestable()) {
+                    String harvestResult = harvestable.harvest();
+                    System.out.printf("从 %s 收获到: %s%n", name, harvestResult);
+                } else {
+                    System.out.printf("%s 今天无法收获。%n", name);
+                }
+            }
+        }
+
+        System.out.printf("今日总维护费用: %.1f 元。%n", totalMaintenanceCost);
     }
 
     private String extractName(String assetInfo) {
