@@ -12,3 +12,6 @@
 ### 1.实现木围栏 `WoodenFence` 类
 这是本题的源代码：[WoodenFence.java](src\main\java\assets\WoodenFence.java)
 
+### 2.实现苹果树 `AppleTree` 类
+这是本题的源代码：[AppleTree.java](src\main\java\assets\AppleTree.java)
+
