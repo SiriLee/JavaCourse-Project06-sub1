@@ -7,7 +7,7 @@ public class SmartReaper extends FarmAsset implements IMaintainable {
     private double efficiency; // 收割效率 (如 0.8 代表 80%)
     private int yearOfService; // 已服役年限
 
-    SmartReaper(String name, double cost, double efficiency, int yearOfService) {
+    public SmartReaper(String name, double cost, double efficiency, int yearOfService) {
         super(name, cost);
         this.efficiency = efficiency;
         this.yearOfService = yearOfService;
