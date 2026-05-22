@@ -40,19 +40,31 @@ public class FarmManager {
             String name = extractName(asset.getAssetInfo());
 
             if (asset instanceof IMaintainable) {
-                IMaintainable maintainable = (IMaintainable) asset;
-                double maintenanceCost = maintainable.performMaintenance();
-                totalMaintenanceCost += maintenanceCost;
-                System.out.printf("对 %s 进行维护，花费 %.1f 元。%n", name, maintenanceCost);
+                try {
+                    IMaintainable maintainable = (IMaintainable) asset;
+                    double maintenanceCost = maintainable.performMaintenance();
+                    totalMaintenanceCost += maintenanceCost;
+                    System.out.printf("对 %s 进行维护，花费 %.1f 元。%n", name, maintenanceCost);
+                } catch (RuntimeException ex) {
+                    System.out.printf("对 %s 进行维护失败。%n", name);
+                }
             }
 
             if (asset instanceof IHarvestable) {
-                IHarvestable harvestable = (IHarvestable) asset;
-                if (harvestable.isHarvestable()) {
-                    String harvestResult = harvestable.harvest();
-                    System.out.printf("从 %s 收获到: %s%n", name, harvestResult);
-                } else {
-                    System.out.printf("%s 今天无法收获。%n", name);
+                try {
+                    IHarvestable harvestable = (IHarvestable) asset;
+                    if (harvestable.isHarvestable()) {
+                        String harvestResult = harvestable.harvest();
+                        if (harvestResult != null) {
+                            System.out.printf("从 %s 收获到: %s%n", name, harvestResult);
+                        } else {
+                            System.out.printf("从 %s 收获失败%n", name);
+                        }
+                    } else {
+                        System.out.printf("%s 今天无法收获。%n", name);
+                    }
+                } catch (RuntimeException ex) {
+                    System.out.printf("从 %s 收获失败%n", name);
                 }
             }
         }
